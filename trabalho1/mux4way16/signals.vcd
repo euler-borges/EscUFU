@@ -1,0 +1,60 @@
+$date
+	Sun Nov  2 09:43:32 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_mux4way16 $end
+$var wire 16 ! out_y [15:0] $end
+$var reg 16 " in_a [15:0] $end
+$var reg 16 # in_b [15:0] $end
+$var reg 16 $ in_c [15:0] $end
+$var reg 16 % in_d [15:0] $end
+$var reg 2 & sel [1:0] $end
+$scope module uut $end
+$var wire 16 ' a [15:0] $end
+$var wire 16 ( b [15:0] $end
+$var wire 16 ) c [15:0] $end
+$var wire 16 * d [15:0] $end
+$var wire 2 + sel [1:0] $end
+$var wire 16 , out [15:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 ,
+b0 +
+b11001100110011 *
+b10001000100010 )
+b1000100010001 (
+b0 '
+b0 &
+b11001100110011 %
+b10001000100010 $
+b1000100010001 #
+b0 "
+b0 !
+$end
+#10
+b1000100010001 !
+b1000100010001 ,
+b1 &
+b1 +
+#20
+b10001000100010 !
+b10001000100010 ,
+b10 &
+b10 +
+#30
+b11001100110011 !
+b11001100110011 ,
+b11 &
+b11 +
+#40

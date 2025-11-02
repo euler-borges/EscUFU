@@ -1,0 +1,38 @@
+$date
+	Sat Nov  1 15:17:17 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_or8way $end
+$var wire 1 ! out_y $end
+$var reg 8 " in_a [7:0] $end
+$scope module uut $end
+$var wire 8 # in [7:0] $end
+$var wire 1 ! out $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 #
+b0 "
+0!
+$end
+#10
+1!
+b11111111 "
+b11111111 #
+#20
+b10101010 "
+b10101010 #
+#30
+b1 "
+b1 #
+#40

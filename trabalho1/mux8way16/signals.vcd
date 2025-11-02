@@ -1,0 +1,96 @@
+$date
+	Sun Nov  2 10:02:20 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_mux8way16 $end
+$var wire 16 ! out_y [15:0] $end
+$var reg 16 " in_a [15:0] $end
+$var reg 16 # in_b [15:0] $end
+$var reg 16 $ in_c [15:0] $end
+$var reg 16 % in_d [15:0] $end
+$var reg 16 & in_e [15:0] $end
+$var reg 16 ' in_f [15:0] $end
+$var reg 16 ( in_g [15:0] $end
+$var reg 16 ) in_h [15:0] $end
+$var reg 3 * sel [2:0] $end
+$scope module uut $end
+$var wire 16 + a [15:0] $end
+$var wire 16 , b [15:0] $end
+$var wire 16 - c [15:0] $end
+$var wire 16 . d [15:0] $end
+$var wire 16 / e [15:0] $end
+$var wire 16 0 f [15:0] $end
+$var wire 16 1 g [15:0] $end
+$var wire 16 2 h [15:0] $end
+$var wire 3 3 sel [2:0] $end
+$var wire 16 4 out [15:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 4
+b0 3
+b111011101110111 2
+b110011001100110 1
+b101010101010101 0
+b100010001000100 /
+b11001100110011 .
+b10001000100010 -
+b1000100010001 ,
+b0 +
+b0 *
+b111011101110111 )
+b110011001100110 (
+b101010101010101 '
+b100010001000100 &
+b11001100110011 %
+b10001000100010 $
+b1000100010001 #
+b0 "
+b0 !
+$end
+#10
+b1000100010001 !
+b1000100010001 4
+b1 *
+b1 3
+#20
+b10001000100010 !
+b10001000100010 4
+b10 *
+b10 3
+#30
+b11001100110011 !
+b11001100110011 4
+b11 *
+b11 3
+#40
+b100010001000100 !
+b100010001000100 4
+b100 *
+b100 3
+#50
+b101010101010101 !
+b101010101010101 4
+b101 *
+b101 3
+#60
+b110011001100110 !
+b110011001100110 4
+b110 *
+b110 3
+#70
+b111011101110111 !
+b111011101110111 4
+b111 *
+b111 3
+#80

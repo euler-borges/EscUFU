@@ -1,0 +1,49 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x58fb9a08d340 .scope module, "tb_not16" "tb_not16" 2 4;
+ .timescale 0 0;
+v0x58fb9a09f860_0 .var "in_a", 15 0;
+v0x58fb9a09f920_0 .net "out_y", 15 0, L_0x58fb9a09f9f0;  1 drivers
+S_0x58fb9a08d4d0 .scope module, "uut" "not16g" 2 12, 3 2 0, S_0x58fb9a08d340;
+ .timescale 0 0;
+    .port_info 0 /INPUT 16 "a";
+    .port_info 1 /OUTPUT 16 "y";
+L_0x58fb9a09f9f0 .functor NOT 16, v0x58fb9a09f860_0, C4<0000000000000000>, C4<0000000000000000>, C4<0000000000000000>;
+v0x58fb9a08d6b0_0 .net "a", 15 0, v0x58fb9a09f860_0;  1 drivers
+v0x58fb9a09f720_0 .net "y", 15 0, L_0x58fb9a09f9f0;  alias, 1 drivers
+    .scope S_0x58fb9a08d340;
+T_0 ;
+    %vpi_call 2 16 "$display", "Testbench para gate not16" {0 0 0};
+    %vpi_call 2 17 "$dumpfile", "signals.vcd" {0 0 0};
+    %vpi_call 2 18 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x58fb9a08d340 {0 0 0};
+    %delay 0, 0;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x58fb9a09f860_0, 0, 16;
+    %delay 10, 0;
+    %pushi/vec4 65535, 0, 16;
+    %store/vec4 v0x58fb9a09f860_0, 0, 16;
+    %delay 10, 0;
+    %pushi/vec4 4660, 0, 16;
+    %store/vec4 v0x58fb9a09f860_0, 0, 16;
+    %delay 10, 0;
+    %vpi_call 2 23 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+    .scope S_0x58fb9a08d340;
+T_1 ;
+    %vpi_call 2 28 "$monitor", "t=%03d: \011a=%d,y=%d\012", $time, v0x58fb9a09f860_0, v0x58fb9a09f920_0 {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "tb_not16.v";
+    "./not16.v";

@@ -1,0 +1,66 @@
+$date
+	Sat Nov  1 14:28:19 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_mux16 $end
+$var wire 16 ! out_y [15:0] $end
+$var reg 16 " in_a [15:0] $end
+$var reg 16 # in_b [15:0] $end
+$var reg 1 $ sel $end
+$scope module uut $end
+$var wire 16 % a [15:0] $end
+$var wire 16 & b [15:0] $end
+$var wire 1 $ sel $end
+$var wire 16 ' y [15:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 '
+b0 &
+b0 %
+0$
+b0 #
+b0 "
+b0 !
+$end
+#10
+b1 #
+b1 &
+#20
+b1 !
+b1 '
+b0 #
+b0 &
+b1 "
+b1 %
+#30
+b10001 !
+b10001 '
+b1 #
+b1 &
+b10001 "
+b10001 %
+#40
+b0 !
+b0 '
+1$
+b0 #
+b0 &
+b0 "
+b0 %
+#50
+b10001 !
+b10001 '
+b10001 #
+b10001 &
+#60

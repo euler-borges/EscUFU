@@ -1,0 +1,88 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x5fa5dce0db80 .scope module, "tb_mux16" "tb_mux16" 2 4;
+ .timescale 0 0;
+v0x5fa5dce24070_0 .var "in_a", 15 0;
+v0x5fa5dce24150_0 .var "in_b", 15 0;
+v0x5fa5dce24220_0 .net "out_y", 15 0, L_0x5fa5dce243f0;  1 drivers
+v0x5fa5dce24320_0 .var "sel", 0 0;
+S_0x5fa5dce0dd10 .scope module, "uut" "mux16g" 2 14, 3 2 0, S_0x5fa5dce0db80;
+ .timescale 0 0;
+    .port_info 0 /INPUT 16 "a";
+    .port_info 1 /INPUT 16 "b";
+    .port_info 2 /INPUT 1 "sel";
+    .port_info 3 /OUTPUT 16 "y";
+v0x5fa5dce0df60_0 .net "a", 15 0, v0x5fa5dce24070_0;  1 drivers
+v0x5fa5dce23d60_0 .net "b", 15 0, v0x5fa5dce24150_0;  1 drivers
+v0x5fa5dce23e40_0 .net "sel", 0 0, v0x5fa5dce24320_0;  1 drivers
+v0x5fa5dce23ee0_0 .net "y", 15 0, L_0x5fa5dce243f0;  alias, 1 drivers
+L_0x5fa5dce243f0 .functor MUXZ 16, v0x5fa5dce24070_0, v0x5fa5dce24150_0, v0x5fa5dce24320_0, C4<>;
+    .scope S_0x5fa5dce0db80;
+T_0 ;
+    %vpi_call 2 18 "$display", "Testbench para mux16 2:1" {0 0 0};
+    %vpi_call 2 19 "$dumpfile", "signals.vcd" {0 0 0};
+    %vpi_call 2 20 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x5fa5dce0db80 {0 0 0};
+    %delay 0, 0;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x5fa5dce24070_0, 0, 16;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x5fa5dce24150_0, 0, 16;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x5fa5dce24320_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x5fa5dce24070_0, 0, 16;
+    %pushi/vec4 1, 0, 16;
+    %store/vec4 v0x5fa5dce24150_0, 0, 16;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x5fa5dce24320_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 16;
+    %store/vec4 v0x5fa5dce24070_0, 0, 16;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x5fa5dce24150_0, 0, 16;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x5fa5dce24320_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 17, 0, 16;
+    %store/vec4 v0x5fa5dce24070_0, 0, 16;
+    %pushi/vec4 1, 0, 16;
+    %store/vec4 v0x5fa5dce24150_0, 0, 16;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x5fa5dce24320_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x5fa5dce24070_0, 0, 16;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x5fa5dce24150_0, 0, 16;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x5fa5dce24320_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x5fa5dce24070_0, 0, 16;
+    %pushi/vec4 17, 0, 16;
+    %store/vec4 v0x5fa5dce24150_0, 0, 16;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x5fa5dce24320_0, 0, 1;
+    %delay 10, 0;
+    %vpi_call 2 28 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+    .scope S_0x5fa5dce0db80;
+T_1 ;
+    %vpi_call 2 33 "$monitor", "t=%03d: \011a=%d,b=%d,y=%d\012", $time, v0x5fa5dce24070_0, v0x5fa5dce24150_0, v0x5fa5dce24220_0 {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "tb_mux16.v";
+    "./mux16.v";

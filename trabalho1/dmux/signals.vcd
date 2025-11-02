@@ -1,0 +1,43 @@
+$date
+	Sat Nov  1 09:47:44 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_dmux $end
+$var wire 1 ! out_z $end
+$var wire 1 " out_y $end
+$var reg 1 # in_a $end
+$var reg 1 $ sel $end
+$scope module uut $end
+$var wire 1 # in $end
+$var wire 1 $ sel $end
+$var wire 1 ! b $end
+$var wire 1 " a $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0$
+0#
+0"
+0!
+$end
+#10
+1$
+#20
+1"
+0$
+1#
+#30
+0"
+1!
+1$
+#40

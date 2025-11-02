@@ -1,0 +1,63 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x647635ea1240 .scope module, "tb_and" "tb_and" 2 4;
+ .timescale 0 0;
+v0x647635eb4a10_0 .var "in_a", 0 0;
+v0x647635eb4ae0_0 .var "in_b", 0 0;
+v0x647635eb4bb0_0 .net "out_y", 0 0, L_0x647635eb4cb0;  1 drivers
+S_0x647635ea13d0 .scope module, "uut" "andg" 2 13, 3 1 0, S_0x647635ea1240;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "a";
+    .port_info 1 /INPUT 1 "b";
+    .port_info 2 /OUTPUT 1 "y";
+L_0x647635eb4cb0 .functor AND 1, v0x647635eb4a10_0, v0x647635eb4ae0_0, C4<1>, C4<1>;
+v0x647635ea1600_0 .net "a", 0 0, v0x647635eb4a10_0;  1 drivers
+v0x647635eb4830_0 .net "b", 0 0, v0x647635eb4ae0_0;  1 drivers
+v0x647635eb48f0_0 .net "y", 0 0, L_0x647635eb4cb0;  alias, 1 drivers
+    .scope S_0x647635ea1240;
+T_0 ;
+    %vpi_call 2 17 "$display", "Testbench para gate and" {0 0 0};
+    %vpi_call 2 18 "$dumpfile", "signals.vcd" {0 0 0};
+    %vpi_call 2 19 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x647635ea1240 {0 0 0};
+    %delay 0, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x647635eb4a10_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x647635eb4ae0_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x647635eb4a10_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x647635eb4ae0_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x647635eb4a10_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x647635eb4ae0_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x647635eb4a10_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x647635eb4ae0_0, 0, 1;
+    %delay 10, 0;
+    %vpi_call 2 25 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+    .scope S_0x647635ea1240;
+T_1 ;
+    %vpi_call 2 30 "$monitor", "t=%03d: \011a=%d,b=%d,y=%d\012", $time, v0x647635eb4a10_0, v0x647635eb4ae0_0, v0x647635eb4bb0_0 {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "tb_and.v";
+    "./and.v";
