@@ -1,0 +1,63 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x5740878ee870 .scope module, "tb_gor16" "tb_gor16" 2 4;
+ .timescale 0 0;
+v0x574087902a50_0 .var "in_a", 15 0;
+v0x574087902b40_0 .var "in_b", 15 0;
+v0x574087902c10_0 .net "out_y", 15 0, L_0x574087902d10;  1 drivers
+S_0x5740878eea00 .scope module, "uut" "gor16" 2 13, 3 2 0, S_0x5740878ee870;
+ .timescale 0 0;
+    .port_info 0 /INPUT 16 "a";
+    .port_info 1 /INPUT 16 "b";
+    .port_info 2 /OUTPUT 16 "y";
+L_0x574087902d10 .functor OR 16, v0x574087902a50_0, v0x574087902b40_0, C4<0000000000000000>, C4<0000000000000000>;
+v0x5740878eec30_0 .net "a", 15 0, v0x574087902a50_0;  1 drivers
+v0x574087902830_0 .net "b", 15 0, v0x574087902b40_0;  1 drivers
+v0x574087902910_0 .net "y", 15 0, L_0x574087902d10;  alias, 1 drivers
+    .scope S_0x5740878ee870;
+T_0 ;
+    %vpi_call 2 17 "$display", "Testbench para gate gor16" {0 0 0};
+    %vpi_call 2 18 "$dumpfile", "signals.vcd" {0 0 0};
+    %vpi_call 2 19 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x5740878ee870 {0 0 0};
+    %delay 0, 0;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x574087902a50_0, 0, 16;
+    %pushi/vec4 0, 0, 16;
+    %store/vec4 v0x574087902b40_0, 0, 16;
+    %delay 10, 0;
+    %pushi/vec4 65535, 0, 16;
+    %store/vec4 v0x574087902a50_0, 0, 16;
+    %pushi/vec4 65535, 0, 16;
+    %store/vec4 v0x574087902b40_0, 0, 16;
+    %delay 10, 0;
+    %pushi/vec4 43690, 0, 16;
+    %store/vec4 v0x574087902a50_0, 0, 16;
+    %pushi/vec4 48059, 0, 16;
+    %store/vec4 v0x574087902b40_0, 0, 16;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 16;
+    %store/vec4 v0x574087902a50_0, 0, 16;
+    %pushi/vec4 16, 0, 16;
+    %store/vec4 v0x574087902b40_0, 0, 16;
+    %delay 10, 0;
+    %vpi_call 2 25 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+    .scope S_0x5740878ee870;
+T_1 ;
+    %vpi_call 2 30 "$monitor", "t=%03d: \011a=%d,b=%d,y=%d\012", $time, v0x574087902a50_0, v0x574087902b40_0, v0x574087902c10_0 {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "tb_gor16.v";
+    "./gor16.v";
