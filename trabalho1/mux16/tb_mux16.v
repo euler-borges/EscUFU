@@ -11,7 +11,7 @@ module tb_mux16;
   wire [15:0] out_y;
 
   // Instancia da UUT (Unit Under Test)
-  mux16g uut (.a(in_a), .b(in_b), .sel(sel), .y(out_y));
+  mux16 uut (.a(in_a), .b(in_b), .sel(sel), .y(out_y));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

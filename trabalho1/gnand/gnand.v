@@ -1,5 +1,5 @@
-module gnand(input wire a, input wire b,output wire y);
+module gnand(input wire ina, input wire inb,output wire out);
 
-    assign y = ~(a & b);
+    assign out = ~(ina & inb);
 
 endmodule

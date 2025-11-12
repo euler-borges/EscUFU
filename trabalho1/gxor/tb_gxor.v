@@ -10,7 +10,7 @@ module tb_gxor;
   wire out_y;
 
   // Instancia da UUT (Unit Under Test)
-  gxor uut (.a(in_a), .b(in_b), .y(out_y));
+  gxor uut (.ina(in_a), .inb(in_b), .out(out_y));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

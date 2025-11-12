@@ -13,7 +13,7 @@ module tb_dmux4way;
   wire out_v;
 
   // Instancia da UUT (Unit Under Test)
-  dmux4way uut (.in(in_a), .sel(sel), .a(out_y), .b(out_z), .c(out_w), .d(out_v));
+  dmux4way uut (.in(in_a), .sel(sel), .outa(out_y), .outb(out_z), .outc(out_w), .outd(out_v));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

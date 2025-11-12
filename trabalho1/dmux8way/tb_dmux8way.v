@@ -17,7 +17,7 @@ module tb_dmux8way;
   wire out_h;
 
   // Instancia da UUT (Unit Under Test)
-  dmux8way uut (.in(in_a), .sel(sel), .a(out_a), .b(out_b), .c(out_c), .d(out_d), .e(out_e), .f(out_f), .g(out_g), .h(out_h));
+  dmux8way uut (.in(in_a), .sel(sel), .outa(out_a), .outb(out_b), .outc(out_c), .outd(out_d), .oute(out_e), .outf(out_f), .outg(out_g), .outh(out_h));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

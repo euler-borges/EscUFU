@@ -1,0 +1,107 @@
+$date
+	Wed Nov 12 13:57:10 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_fulladder $end
+$var wire 1 ! out_sum $end
+$var wire 1 " out_carry_out $end
+$var reg 1 # in_a $end
+$var reg 1 $ in_b $end
+$var reg 1 % in_carry_in $end
+$scope module uut $end
+$var wire 1 % carry_in $end
+$var wire 1 " carry_out $end
+$var wire 1 # ina $end
+$var wire 1 $ inb $end
+$var wire 1 & sum1 $end
+$var wire 1 ! sum $end
+$var wire 1 ' carry2 $end
+$var wire 1 ( carry1 $end
+$scope module ha1 $end
+$var wire 1 # ina $end
+$var wire 1 $ inb $end
+$var wire 1 & sum $end
+$var wire 1 ( carry $end
+$scope module and_gate $end
+$var wire 1 # ina $end
+$var wire 1 $ inb $end
+$var wire 1 ( out $end
+$upscope $end
+$scope module xor_gate $end
+$var wire 1 # ina $end
+$var wire 1 $ inb $end
+$var wire 1 & out $end
+$upscope $end
+$upscope $end
+$scope module ha2 $end
+$var wire 1 & ina $end
+$var wire 1 % inb $end
+$var wire 1 ! sum $end
+$var wire 1 ' carry $end
+$scope module and_gate $end
+$var wire 1 & ina $end
+$var wire 1 % inb $end
+$var wire 1 ' out $end
+$upscope $end
+$scope module xor_gate $end
+$var wire 1 & ina $end
+$var wire 1 % inb $end
+$var wire 1 ! out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0(
+0'
+0&
+0%
+0$
+0#
+0"
+0!
+$end
+#10
+1!
+1%
+#20
+1&
+0%
+1$
+#30
+1"
+1'
+0!
+1%
+#40
+0"
+0'
+1!
+0%
+0$
+1#
+#50
+1"
+1'
+0!
+1%
+#60
+0'
+1(
+0&
+0%
+1$
+#70
+1!
+1%
+#80

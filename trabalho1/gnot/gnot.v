@@ -1,6 +1,6 @@
 // NOT gate
-module gnot(input wire a, output wire y);
+module gnot(input wire in, output wire out);
     
-    assign y = ~a;
+    assign out = ~in;
 
 endmodule

@@ -1,6 +1,6 @@
 // MUX 2:1
-module muxg(input wire a, input wire b, input wire sel, output wire y);
+module mux(input wire ina, input wire inb, input wire sel, output wire out);
 
-    assign y = sel ? b : a;
+    assign out = sel ? inb : ina;
 
 endmodule

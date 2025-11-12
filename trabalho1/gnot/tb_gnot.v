@@ -9,7 +9,7 @@ module tb_gnot;
   wire out_y;
 
   // Instancia da UUT (Unit Under Test)
-  gnot uut (.a(in_a), .y(out_y));
+  gnot uut (.in(in_a), .out(out_y));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

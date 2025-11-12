@@ -1,6 +1,6 @@
 // OR 16-bit
-module gor16(input wire [15:0] a, input wire [15:0] b, output wire [15:0] y);
+module gor16(input wire [15:0] ina, input wire [15:0] inb, output wire [15:0] out);
 
-    assign y = a | b;
+    assign out = ina | inb;
 
 endmodule

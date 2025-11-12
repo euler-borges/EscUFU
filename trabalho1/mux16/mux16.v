@@ -1,6 +1,6 @@
 // MUX 16-bit
-module mux16g(input wire [15:0] a, input wire [15:0] b, input wire sel, output wire [15:0] y);
+module mux16(input wire [15:0] ina, input wire [15:0] inb, input wire sel, output wire [15:0] out);
 
-    assign y = sel ? b : a;
+    assign out = sel ? inb : ina;
 
 endmodule

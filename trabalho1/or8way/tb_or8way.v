@@ -9,7 +9,7 @@ module tb_or8way;
   wire out_y;
 
   // Instancia da UUT (Unit Under Test)
-  or8wayg uut (.in(in_a), .out(out_y));
+  or8way uut (.in(in_a), .out(out_y));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

@@ -1,6 +1,6 @@
 // OR gate
-module gor(input wire a, input wire b, output wire y);
+module gor(input wire ina, input wire inb, output wire out);
 
-    assign y = a | b;
+    assign out = ina | inb;
 
 endmodule

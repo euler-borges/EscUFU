@@ -11,7 +11,7 @@ module tb_dmux;
   wire out_z;
 
   // Instancia da UUT (Unit Under Test)
-  dmuxg uut (.in(in_a), .sel(sel), .a(out_y), .b(out_z));
+  dmux uut (.in(in_a), .sel(sel), .a(out_y), .b(out_z));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

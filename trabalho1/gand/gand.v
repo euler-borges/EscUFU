@@ -1,5 +1,5 @@
-module gand(input wire a, input wire b,output wire y);
+module gand(input wire ina, input wire inb,output wire out);
 
-    assign y = a & b;
+    assign out = ina & inb;
 
 endmodule

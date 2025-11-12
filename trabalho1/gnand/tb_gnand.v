@@ -10,7 +10,7 @@ module tb_gnand;
   wire out_y;
 
   // Instancia da UUT (Unit Under Test)
-  gnand uut (.a(in_a), .b(in_b), .y(out_y));
+  gnand uut (.ina(in_a), .inb(in_b), .out(out_y));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

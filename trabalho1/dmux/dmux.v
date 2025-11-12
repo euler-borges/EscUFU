@@ -1,7 +1,7 @@
 // DMUX 1:2
-module dmuxg(input wire in, input wire sel, output wire a, output wire b);
+module dmux(input wire in, input wire sel, output wire ina, output wire inb);
 
-    assign a = sel ? 1'b0 : in;
-    assign b = sel ? in : 1'b0;
+    assign ina = sel ? 1'b0 : in;
+    assign inb = sel ? in : 1'b0;
 
 endmodule

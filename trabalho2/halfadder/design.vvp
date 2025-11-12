@@ -1,0 +1,85 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x623266cb61d0 .scope module, "tb_halfadder" "tb_halfadder" 2 4;
+ .timescale 0 0;
+v0x623266ccccd0_0 .var "in_a", 0 0;
+v0x623266cccd90_0 .var "in_b", 0 0;
+v0x623266ccce50_0 .net "out_c", 0 0, L_0x623266ccd0a0;  1 drivers
+v0x623266cccf40_0 .net "out_s", 0 0, L_0x623266ccd030;  1 drivers
+S_0x623266cb6360 .scope module, "uut" "halfadder" 2 14, 3 4 0, S_0x623266cb61d0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "ina";
+    .port_info 1 /INPUT 1 "inb";
+    .port_info 2 /OUTPUT 1 "sum";
+    .port_info 3 /OUTPUT 1 "carry";
+v0x623266ccc930_0 .net "carry", 0 0, L_0x623266ccd0a0;  alias, 1 drivers
+v0x623266ccca00_0 .net "ina", 0 0, v0x623266ccccd0_0;  1 drivers
+v0x623266cccaf0_0 .net "inb", 0 0, v0x623266cccd90_0;  1 drivers
+v0x623266cccbe0_0 .net "sum", 0 0, L_0x623266ccd030;  alias, 1 drivers
+S_0x623266cb7840 .scope module, "and_gate" "gand" 3 11, 4 1 0, S_0x623266cb6360;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "ina";
+    .port_info 1 /INPUT 1 "inb";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x623266ccd0a0 .functor AND 1, v0x623266ccccd0_0, v0x623266cccd90_0, C4<1>, C4<1>;
+v0x623266cb65b0_0 .net "ina", 0 0, v0x623266ccccd0_0;  alias, 1 drivers
+v0x623266ccc280_0 .net "inb", 0 0, v0x623266cccd90_0;  alias, 1 drivers
+v0x623266ccc340_0 .net "out", 0 0, L_0x623266ccd0a0;  alias, 1 drivers
+S_0x623266ccc460 .scope module, "xor_gate" "gxor" 3 10, 5 2 0, S_0x623266cb6360;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "ina";
+    .port_info 1 /INPUT 1 "inb";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x623266ccd030 .functor XOR 1, v0x623266ccccd0_0, v0x623266cccd90_0, C4<0>, C4<0>;
+v0x623266ccc690_0 .net "ina", 0 0, v0x623266ccccd0_0;  alias, 1 drivers
+v0x623266ccc750_0 .net "inb", 0 0, v0x623266cccd90_0;  alias, 1 drivers
+v0x623266ccc820_0 .net "out", 0 0, L_0x623266ccd030;  alias, 1 drivers
+    .scope S_0x623266cb61d0;
+T_0 ;
+    %vpi_call 2 18 "$display", "Testbench para gate halfadder" {0 0 0};
+    %vpi_call 2 19 "$dumpfile", "signals.vcd" {0 0 0};
+    %vpi_call 2 20 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x623266cb61d0 {0 0 0};
+    %delay 0, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x623266ccccd0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x623266cccd90_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x623266ccccd0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x623266cccd90_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x623266ccccd0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x623266cccd90_0, 0, 1;
+    %delay 10, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x623266ccccd0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x623266cccd90_0, 0, 1;
+    %delay 10, 0;
+    %vpi_call 2 26 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+    .scope S_0x623266cb61d0;
+T_1 ;
+    %vpi_call 2 31 "$monitor", "t=%03d: \011a=%d,b=%d,sum=%d,carry=%d\012", $time, v0x623266ccccd0_0, v0x623266cccd90_0, v0x623266cccf40_0, v0x623266ccce50_0 {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 6;
+    "N/A";
+    "<interactive>";
+    "tb_halfadder.v";
+    "./halfadder.v";
+    "./../../trabalho1/gand/gand.v";
+    "./../../trabalho1/gxor/gxor.v";

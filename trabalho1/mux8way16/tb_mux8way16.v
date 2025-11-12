@@ -17,7 +17,7 @@ module tb_mux8way16;
   wire [15:0] out_y;
 
   // Instancia da UUT (Unit Under Test)
-  mux8way16g uut (.a(in_a), .b(in_b), .c(in_c), .d(in_d), .e(in_e), .f(in_f), .g(in_g), .h(in_h), .sel(sel), .out(out_y));
+  mux8way16 uut (.ina(in_a), .inb(in_b), .inc(in_c), .ind(in_d), .ine(in_e), .inf(in_f), .ing(in_g), .inh(in_h), .sel(sel), .out(out_y));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

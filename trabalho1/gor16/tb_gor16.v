@@ -10,7 +10,7 @@ module tb_gor16;
   wire [15:0] out_y;
 
   // Instancia da UUT (Unit Under Test)
-  gor16 uut (.a(in_a), .b(in_b), .y(out_y));
+  gor16 uut (.ina(in_a), .inb(in_b), .out(out_y));
 
   // Como os sinais irao variar durante a simulacao
   initial begin

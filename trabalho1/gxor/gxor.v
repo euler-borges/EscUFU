@@ -1,6 +1,6 @@
 // XOR gate
-module gxor(input wire a, input wire b, output wire y);
+module gxor(input wire ina, input wire inb, output wire out);
 
-    assign y = a ^ b;
+    assign out = ina ^ inb;
 
 endmodule
