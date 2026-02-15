@@ -1,0 +1,434 @@
+$date
+	Sun Nov 30 09:35:23 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_ram $end
+$var wire 16 ! dout [15:0] $end
+$var parameter 32 " ADDR_WIDTH $end
+$var parameter 35 # DEPTH $end
+$var reg 3 $ addr [2:0] $end
+$var reg 1 % clk $end
+$var reg 16 & din [15:0] $end
+$var reg 1 ' load $end
+$var integer 32 ( i [31:0] $end
+$scope module uut $end
+$var wire 3 ) addr [2:0] $end
+$var wire 1 % clk $end
+$var wire 16 * din [15:0] $end
+$var wire 16 + dout [15:0] $end
+$var wire 1 ' load $end
+$var parameter 32 , ADDR_WIDTH $end
+$var parameter 35 - DEPTH $end
+$scope begin gen_regs[0] $end
+$var parameter 2 . i $end
+$scope module reg_cell $end
+$var wire 1 % clk $end
+$var wire 16 / in [15:0] $end
+$var wire 1 0 load $end
+$var reg 16 1 out [15:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_regs[1] $end
+$var parameter 2 2 i $end
+$scope module reg_cell $end
+$var wire 1 % clk $end
+$var wire 16 3 in [15:0] $end
+$var wire 1 4 load $end
+$var reg 16 5 out [15:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_regs[2] $end
+$var parameter 3 6 i $end
+$scope module reg_cell $end
+$var wire 1 % clk $end
+$var wire 16 7 in [15:0] $end
+$var wire 1 8 load $end
+$var reg 16 9 out [15:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_regs[3] $end
+$var parameter 3 : i $end
+$scope module reg_cell $end
+$var wire 1 % clk $end
+$var wire 16 ; in [15:0] $end
+$var wire 1 < load $end
+$var reg 16 = out [15:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_regs[4] $end
+$var parameter 4 > i $end
+$scope module reg_cell $end
+$var wire 1 % clk $end
+$var wire 16 ? in [15:0] $end
+$var wire 1 @ load $end
+$var reg 16 A out [15:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_regs[5] $end
+$var parameter 4 B i $end
+$scope module reg_cell $end
+$var wire 1 % clk $end
+$var wire 16 C in [15:0] $end
+$var wire 1 D load $end
+$var reg 16 E out [15:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_regs[6] $end
+$var parameter 4 F i $end
+$scope module reg_cell $end
+$var wire 1 % clk $end
+$var wire 16 G in [15:0] $end
+$var wire 1 H load $end
+$var reg 16 I out [15:0] $end
+$upscope $end
+$upscope $end
+$scope begin gen_regs[7] $end
+$var parameter 4 J i $end
+$scope module reg_cell $end
+$var wire 1 % clk $end
+$var wire 16 K in [15:0] $end
+$var wire 1 L load $end
+$var reg 16 M out [15:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b111 J
+b110 F
+b101 B
+b100 >
+b11 :
+b10 6
+b1 2
+b0 .
+b1000 -
+b11 ,
+b1000 #
+b11 "
+$end
+#0
+$dumpvars
+bx M
+0L
+b0 K
+bx I
+0H
+b0 G
+bx E
+0D
+b0 C
+bx A
+0@
+b0 ?
+bx =
+0<
+b0 ;
+bx 9
+08
+b0 7
+bx 5
+04
+b0 3
+bx 1
+00
+b0 /
+bx +
+b0 *
+b0 )
+bx (
+0'
+b0 &
+0%
+b0 $
+bx !
+$end
+#5
+1%
+#10
+b0 (
+0%
+#15
+1%
+#20
+10
+1'
+b1 (
+0%
+#25
+b0 1
+b0 !
+b0 +
+1%
+#30
+00
+14
+b1 &
+b1 *
+b1 /
+b1 3
+b1 7
+b1 ;
+b1 ?
+b1 C
+b1 G
+b1 K
+bx !
+bx +
+b1 $
+b1 )
+b10 (
+0%
+#35
+b1 5
+b1 !
+b1 +
+1%
+#40
+04
+18
+b10 &
+b10 *
+b10 /
+b10 3
+b10 7
+b10 ;
+b10 ?
+b10 C
+b10 G
+b10 K
+bx !
+bx +
+b10 $
+b10 )
+b11 (
+0%
+#45
+b10 9
+b10 !
+b10 +
+1%
+#50
+08
+1<
+b11 &
+b11 *
+b11 /
+b11 3
+b11 7
+b11 ;
+b11 ?
+b11 C
+b11 G
+b11 K
+bx !
+bx +
+b11 $
+b11 )
+b100 (
+0%
+#55
+b11 =
+b11 !
+b11 +
+1%
+#60
+0<
+1@
+b100 &
+b100 *
+b100 /
+b100 3
+b100 7
+b100 ;
+b100 ?
+b100 C
+b100 G
+b100 K
+bx !
+bx +
+b100 $
+b100 )
+b101 (
+0%
+#65
+b100 A
+b100 !
+b100 +
+1%
+#70
+0@
+1D
+b101 &
+b101 *
+b101 /
+b101 3
+b101 7
+b101 ;
+b101 ?
+b101 C
+b101 G
+b101 K
+bx !
+bx +
+b101 $
+b101 )
+b110 (
+0%
+#75
+b101 E
+b101 !
+b101 +
+1%
+#80
+0D
+1H
+b110 &
+b110 *
+b110 /
+b110 3
+b110 7
+b110 ;
+b110 ?
+b110 C
+b110 G
+b110 K
+bx !
+bx +
+b110 $
+b110 )
+b111 (
+0%
+#85
+b110 I
+b110 !
+b110 +
+1%
+#90
+0H
+1L
+b111 &
+b111 *
+b111 /
+b111 3
+b111 7
+b111 ;
+b111 ?
+b111 C
+b111 G
+b111 K
+bx !
+bx +
+b111 $
+b111 )
+b1000 (
+0%
+#95
+b111 M
+b111 !
+b111 +
+1%
+#100
+0L
+b0 &
+b0 *
+b0 /
+b0 3
+b0 7
+b0 ;
+b0 ?
+b0 C
+b0 G
+b0 K
+0'
+b0 (
+0%
+#105
+1%
+#110
+b0 !
+b0 +
+b0 $
+b0 )
+0%
+#115
+1%
+#116
+b1 (
+#120
+b1 !
+b1 +
+b1 $
+b1 )
+0%
+#125
+1%
+#126
+b10 (
+#130
+b10 !
+b10 +
+b10 $
+b10 )
+0%
+#135
+1%
+#136
+b11 (
+#140
+b11 !
+b11 +
+b11 $
+b11 )
+0%
+#145
+1%
+#146
+b100 (
+#150
+b100 !
+b100 +
+b100 $
+b100 )
+0%
+#155
+1%
+#156
+b101 (
+#160
+b101 !
+b101 +
+b101 $
+b101 )
+0%
+#165
+1%
+#166
+b110 (
+#170
+b110 !
+b110 +
+b110 $
+b110 )
+0%
+#175
+1%
+#176
+b111 (
+#180
+b111 !
+b111 +
+b111 $
+b111 )
+0%
+#185
+1%
+#186
+b1000 (

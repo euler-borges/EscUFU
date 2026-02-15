@@ -1,0 +1,800 @@
+$date
+	Sat Nov 29 10:31:24 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_reg16_struct $end
+$var wire 16 ! out [15:0] $end
+$var reg 1 " clk $end
+$var reg 16 # in [15:0] $end
+$var reg 1 $ load $end
+$scope module uut $end
+$var wire 1 " clk $end
+$var wire 16 % in [15:0] $end
+$var wire 1 $ load $end
+$var wire 16 & out [15:0] $end
+$scope begin gen_reg1b[0] $end
+$var parameter 2 ' i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 ( in $end
+$var wire 1 $ load $end
+$var wire 1 ) out $end
+$var wire 1 * q $end
+$var wire 1 + dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 , qn $end
+$var wire 1 - rst $end
+$var wire 1 + d $end
+$var reg 1 * q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 * ina $end
+$var wire 1 ( inb $end
+$var wire 1 $ sel $end
+$var wire 1 + out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[1] $end
+$var parameter 2 . i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 / in $end
+$var wire 1 $ load $end
+$var wire 1 0 out $end
+$var wire 1 1 q $end
+$var wire 1 2 dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 3 qn $end
+$var wire 1 4 rst $end
+$var wire 1 2 d $end
+$var reg 1 1 q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 1 ina $end
+$var wire 1 / inb $end
+$var wire 1 $ sel $end
+$var wire 1 2 out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[2] $end
+$var parameter 3 5 i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 6 in $end
+$var wire 1 $ load $end
+$var wire 1 7 out $end
+$var wire 1 8 q $end
+$var wire 1 9 dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 : qn $end
+$var wire 1 ; rst $end
+$var wire 1 9 d $end
+$var reg 1 8 q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 8 ina $end
+$var wire 1 6 inb $end
+$var wire 1 $ sel $end
+$var wire 1 9 out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[3] $end
+$var parameter 3 < i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 = in $end
+$var wire 1 $ load $end
+$var wire 1 > out $end
+$var wire 1 ? q $end
+$var wire 1 @ dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 A qn $end
+$var wire 1 B rst $end
+$var wire 1 @ d $end
+$var reg 1 ? q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 ? ina $end
+$var wire 1 = inb $end
+$var wire 1 $ sel $end
+$var wire 1 @ out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[4] $end
+$var parameter 4 C i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 D in $end
+$var wire 1 $ load $end
+$var wire 1 E out $end
+$var wire 1 F q $end
+$var wire 1 G dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 H qn $end
+$var wire 1 I rst $end
+$var wire 1 G d $end
+$var reg 1 F q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 F ina $end
+$var wire 1 D inb $end
+$var wire 1 $ sel $end
+$var wire 1 G out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[5] $end
+$var parameter 4 J i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 K in $end
+$var wire 1 $ load $end
+$var wire 1 L out $end
+$var wire 1 M q $end
+$var wire 1 N dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 O qn $end
+$var wire 1 P rst $end
+$var wire 1 N d $end
+$var reg 1 M q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 M ina $end
+$var wire 1 K inb $end
+$var wire 1 $ sel $end
+$var wire 1 N out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[6] $end
+$var parameter 4 Q i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 R in $end
+$var wire 1 $ load $end
+$var wire 1 S out $end
+$var wire 1 T q $end
+$var wire 1 U dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 V qn $end
+$var wire 1 W rst $end
+$var wire 1 U d $end
+$var reg 1 T q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 T ina $end
+$var wire 1 R inb $end
+$var wire 1 $ sel $end
+$var wire 1 U out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[7] $end
+$var parameter 4 X i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 Y in $end
+$var wire 1 $ load $end
+$var wire 1 Z out $end
+$var wire 1 [ q $end
+$var wire 1 \ dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 ] qn $end
+$var wire 1 ^ rst $end
+$var wire 1 \ d $end
+$var reg 1 [ q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 [ ina $end
+$var wire 1 Y inb $end
+$var wire 1 $ sel $end
+$var wire 1 \ out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[8] $end
+$var parameter 5 _ i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 ` in $end
+$var wire 1 $ load $end
+$var wire 1 a out $end
+$var wire 1 b q $end
+$var wire 1 c dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 d qn $end
+$var wire 1 e rst $end
+$var wire 1 c d $end
+$var reg 1 b q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 b ina $end
+$var wire 1 ` inb $end
+$var wire 1 $ sel $end
+$var wire 1 c out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[9] $end
+$var parameter 5 f i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 g in $end
+$var wire 1 $ load $end
+$var wire 1 h out $end
+$var wire 1 i q $end
+$var wire 1 j dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 k qn $end
+$var wire 1 l rst $end
+$var wire 1 j d $end
+$var reg 1 i q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 i ina $end
+$var wire 1 g inb $end
+$var wire 1 $ sel $end
+$var wire 1 j out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[10] $end
+$var parameter 5 m i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 n in $end
+$var wire 1 $ load $end
+$var wire 1 o out $end
+$var wire 1 p q $end
+$var wire 1 q dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 r qn $end
+$var wire 1 s rst $end
+$var wire 1 q d $end
+$var reg 1 p q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 p ina $end
+$var wire 1 n inb $end
+$var wire 1 $ sel $end
+$var wire 1 q out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[11] $end
+$var parameter 5 t i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 u in $end
+$var wire 1 $ load $end
+$var wire 1 v out $end
+$var wire 1 w q $end
+$var wire 1 x dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 y qn $end
+$var wire 1 z rst $end
+$var wire 1 x d $end
+$var reg 1 w q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 w ina $end
+$var wire 1 u inb $end
+$var wire 1 $ sel $end
+$var wire 1 x out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[12] $end
+$var parameter 5 { i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 | in $end
+$var wire 1 $ load $end
+$var wire 1 } out $end
+$var wire 1 ~ q $end
+$var wire 1 !" dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 "" qn $end
+$var wire 1 #" rst $end
+$var wire 1 !" d $end
+$var reg 1 ~ q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 ~ ina $end
+$var wire 1 | inb $end
+$var wire 1 $ sel $end
+$var wire 1 !" out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[13] $end
+$var parameter 5 $" i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 %" in $end
+$var wire 1 $ load $end
+$var wire 1 &" out $end
+$var wire 1 '" q $end
+$var wire 1 (" dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 )" qn $end
+$var wire 1 *" rst $end
+$var wire 1 (" d $end
+$var reg 1 '" q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 '" ina $end
+$var wire 1 %" inb $end
+$var wire 1 $ sel $end
+$var wire 1 (" out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[14] $end
+$var parameter 5 +" i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 ," in $end
+$var wire 1 $ load $end
+$var wire 1 -" out $end
+$var wire 1 ." q $end
+$var wire 1 /" dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 0" qn $end
+$var wire 1 1" rst $end
+$var wire 1 /" d $end
+$var reg 1 ." q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 ." ina $end
+$var wire 1 ," inb $end
+$var wire 1 $ sel $end
+$var wire 1 /" out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin gen_reg1b[15] $end
+$var parameter 5 2" i $end
+$scope module reg_bit $end
+$var wire 1 " clk $end
+$var wire 1 3" in $end
+$var wire 1 $ load $end
+$var wire 1 4" out $end
+$var wire 1 5" q $end
+$var wire 1 6" dff_in $end
+$scope module dff0 $end
+$var wire 1 " clk $end
+$var wire 1 7" qn $end
+$var wire 1 8" rst $end
+$var wire 1 6" d $end
+$var reg 1 5" q $end
+$upscope $end
+$scope module mux0 $end
+$var wire 1 5" ina $end
+$var wire 1 3" inb $end
+$var wire 1 $ sel $end
+$var wire 1 6" out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1111 2"
+b1110 +"
+b1101 $"
+b1100 {
+b1011 t
+b1010 m
+b1001 f
+b1000 _
+b111 X
+b110 Q
+b101 J
+b100 C
+b11 <
+b10 5
+b1 .
+b0 '
+$end
+#0
+$dumpvars
+z8"
+x7"
+x6"
+x5"
+x4"
+03"
+z1"
+x0"
+x/"
+x."
+x-"
+0,"
+z*"
+x)"
+x("
+x'"
+x&"
+0%"
+z#"
+x""
+x!"
+x~
+x}
+0|
+zz
+xy
+xx
+xw
+xv
+0u
+zs
+xr
+xq
+xp
+xo
+0n
+zl
+xk
+xj
+xi
+xh
+0g
+ze
+xd
+xc
+xb
+xa
+0`
+z^
+x]
+x\
+x[
+xZ
+0Y
+zW
+xV
+xU
+xT
+xS
+0R
+zP
+xO
+xN
+xM
+xL
+0K
+zI
+xH
+xG
+xF
+xE
+0D
+zB
+xA
+x@
+x?
+x>
+0=
+z;
+x:
+x9
+x8
+x7
+06
+z4
+x3
+x2
+x1
+x0
+0/
+z-
+x,
+x+
+x*
+x)
+0(
+bx &
+b0 %
+0$
+b0 #
+0"
+bx !
+$end
+#5
+1"
+#7
+16
+1D
+1K
+1g
+1|
+0+
+02
+19
+0@
+1G
+1N
+0U
+0\
+0c
+1j
+0q
+0x
+1!"
+0("
+0/"
+06"
+b1001000110100 #
+b1001000110100 %
+1$
+#10
+0"
+#15
+17"
+10"
+1)"
+0""
+1y
+1r
+0k
+1d
+1]
+1V
+0O
+0H
+1A
+0:
+13
+1,
+04"
+05"
+0-"
+0."
+0&"
+0'"
+1}
+1~
+0v
+0w
+0o
+0p
+1h
+1i
+0a
+0b
+0Z
+0[
+0S
+0T
+1L
+1M
+1E
+1F
+0>
+0?
+17
+18
+00
+01
+b1001000110100 !
+b1001000110100 &
+0)
+0*
+1"
+#17
+1(
+1=
+0D
+0K
+1R
+1Y
+1`
+1u
+0|
+1%"
+13"
+b1010101111001101 #
+b1010101111001101 %
+0$
+#20
+0"
+#25
+1"
+#27
+12
+1q
+1/"
+1/
+1D
+1K
+1n
+1|
+1,"
+1+
+1@
+1G
+1N
+1U
+1\
+1c
+1x
+1!"
+1("
+16"
+b1111111111111111 #
+b1111111111111111 %
+1$
+#30
+0"
+#35
+07"
+00"
+0)"
+0y
+0r
+0d
+0]
+0V
+0A
+03
+0,
+14"
+15"
+1-"
+1."
+1&"
+1'"
+1v
+1w
+1o
+1p
+1a
+1b
+1Z
+1[
+1S
+1T
+1>
+1?
+10
+11
+b1111111111111111 !
+b1111111111111111 &
+1)
+1*
+1"
+#37
+0(
+0/
+06
+0=
+0D
+0K
+0R
+0Y
+0`
+0g
+0n
+0u
+0|
+0%"
+0,"
+03"
+b0 #
+b0 %
+0$
+#40
+0"
+#45
+1"
+#47
+1D
+1K
+1R
+1Y
+0+
+02
+09
+0@
+1G
+1N
+1U
+1\
+0c
+0j
+0q
+0x
+0!"
+0("
+0/"
+06"
+b11110000 #
+b11110000 %
+1$
+#50
+0"
+#55
+17"
+10"
+1)"
+1""
+1y
+1r
+1k
+1d
+1A
+1:
+13
+1,
+04"
+05"
+0-"
+0."
+0&"
+0'"
+0}
+0~
+0v
+0w
+0o
+0p
+0h
+0i
+0a
+0b
+0>
+0?
+07
+08
+00
+01
+b11110000 !
+b11110000 &
+0)
+0*
+1"
+#57
+1/
+1=
+0D
+0R
+1g
+1u
+1%"
+13"
+b1010101010101010 #
+b1010101010101010 %
+0$
+#60
+0"
+#65
+1"
+#67

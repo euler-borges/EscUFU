@@ -1,10 +1,12 @@
+`ifndef ALU_V
+`define ALU_V
 `include "../../trabalho1/mux16/mux16.v"
 `include "../../trabalho1/gnot16/gnot16.v"
 `include "../../trabalho1/gand16/gand16.v"
 `include "../../trabalho1/or8way/or8way.v"
 `include "../../trabalho1/gor/gor.v"
 `include "../../trabalho1/gnot/gnot.v"
-`include "../add16/add16.v"
+`include "../../trabalho2/add16/add16.v"
 
 module alu(
     input [15:0] x,        // Entrada x (16 bits)
@@ -95,3 +97,4 @@ module alu(
     wire [15:0] x2_temp, y2_temp, sum_xy, and_xy, not_fxy;
 
 endmodule
+`endif

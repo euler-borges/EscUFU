@@ -1,4 +1,6 @@
-`include "../halfadder/halfadder.v"
+`ifndef FULLADDER_V
+`define FULLADDER_V
+`include "../../trabalho2/halfadder/halfadder.v"
 
 module fulladder(
     input ina,
@@ -18,3 +20,4 @@ module fulladder(
     // Carry out é o OR dos dois carries
     assign carry_out = carry1 | carry2;
 endmodule
+`endif

@@ -1,4 +1,6 @@
-`include "../fulladder/fulladder.v"
+`ifndef ADD16_V
+`define ADD16_V
+`include "../../trabalho2/fulladder/fulladder.v"
 
 module add16(
     input [15:0] ina,
@@ -20,3 +22,4 @@ module add16(
         end
     endgenerate
 endmodule
+`endif

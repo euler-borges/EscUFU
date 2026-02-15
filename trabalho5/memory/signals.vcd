@@ -1,0 +1,174 @@
+$date
+	Sun Feb 15 17:03:48 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_memory $end
+$var wire 16 ! out [15:0] $end
+$var reg 15 " address [14:0] $end
+$var reg 1 # clk $end
+$var reg 16 $ in [15:0] $end
+$var reg 1 % load $end
+$var integer 32 & fail_count [31:0] $end
+$var integer 32 ' pass_count [31:0] $end
+$scope module uut $end
+$var wire 15 ( address [14:0] $end
+$var wire 1 # clk $end
+$var wire 16 ) in [15:0] $end
+$var wire 1 % load $end
+$var wire 1 * load_ram $end
+$var wire 1 + load_screen $end
+$var wire 16 , ram_out [15:0] $end
+$var wire 16 - screen_out [15:0] $end
+$var wire 1 . sel_kbd $end
+$var wire 1 / sel_ram $end
+$var wire 1 0 sel_screen $end
+$var wire 16 1 out [15:0] $end
+$var wire 16 2 kbd_out [15:0] $end
+$var reg 16 3 kbd_reg [15:0] $end
+$var integer 32 4 i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b10000000000000 4
+b0 3
+b0 2
+b0 1
+00
+1/
+0.
+b0 -
+b0 ,
+0+
+0*
+b0 )
+b0 (
+b0 '
+b0 &
+0%
+b0 $
+0#
+b0 "
+b0 !
+$end
+#5
+1#
+#10
+0#
+#12
+1*
+1%
+b1010101111001101 $
+b1010101111001101 )
+#15
+b1010101111001101 !
+b1010101111001101 1
+b1010101111001101 ,
+1#
+#20
+0#
+#22
+0*
+0%
+#25
+1#
+#30
+0#
+#32
+b0 !
+b0 1
+1*
+b0 ,
+1%
+b1001000110100 $
+b1001000110100 )
+b1100100 "
+b1100100 (
+b1 '
+#35
+b1001000110100 !
+b1001000110100 1
+b1001000110100 ,
+1#
+#40
+0#
+#42
+0*
+0%
+#45
+1#
+#50
+0#
+#52
+b1010101111001101 !
+b1010101111001101 1
+b1010101111001101 ,
+b0 "
+b0 (
+b10 '
+#55
+1#
+#60
+0#
+#62
+b0 !
+b0 1
+1+
+0/
+10
+0*
+1%
+b1111111111111111 $
+b1111111111111111 )
+b100000000000000 "
+b100000000000000 (
+b11 '
+#65
+b1111111111111111 !
+b1111111111111111 1
+b1111111111111111 -
+1#
+#70
+0#
+#72
+0+
+0%
+#75
+1#
+#80
+0#
+#82
+b1001011 !
+b1001011 1
+00
+1.
+b0 ,
+b110000000000000 "
+b110000000000000 (
+b1001011 2
+b1001011 3
+b100 '
+#85
+1#
+#90
+0#
+#92
+b101 '
+#95
+1#
+#100
+0#
+#105
+1#
+#110
+0#
+#112

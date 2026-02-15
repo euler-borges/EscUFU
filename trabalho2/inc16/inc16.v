@@ -1,4 +1,6 @@
-`include "../add16/add16.v"
+`ifndef INC16_V
+`define INC16_V
+`include "../../trabalho2/add16/add16.v"
 
 module inc16(
     input [15:0] ina,
@@ -10,3 +12,4 @@ module inc16(
     add16 adder(.ina(ina), .inb(16'b0000000000000001), .out(out));
     
 endmodule
+`endif

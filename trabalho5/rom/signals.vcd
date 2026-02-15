@@ -1,0 +1,63 @@
+$date
+	Sun Feb 15 16:08:27 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_rom32k $end
+$var wire 16 ! out [15:0] $end
+$var reg 15 " address [14:0] $end
+$var integer 32 # fail_count [31:0] $end
+$var integer 32 $ pass_count [31:0] $end
+$scope module uut $end
+$var wire 15 % address [14:0] $end
+$var wire 16 & out [15:0] $end
+$var integer 32 ' i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1000000000000000 '
+bx &
+bx %
+b0 $
+b0 #
+bx "
+bx !
+$end
+#10
+b10 !
+b10 &
+b0 "
+b0 %
+#20
+b1 $
+#30
+b1110110000010000 !
+b1110110000010000 &
+b1 "
+b1 %
+#40
+b10 $
+#50
+b1110001100001000 !
+b1110001100001000 &
+b101 "
+b101 %
+#60
+b11 $
+#70
+b0 !
+b0 &
+b1100100 "
+b1100100 %
+#80
+b100 $
+#100
